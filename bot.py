@@ -260,7 +260,7 @@ async def handle_chat(update: Update, context: ContextTypes.DEFAULT_TYPE):
 # --- ЗАПУСК БОТА ---
 def main():
     # ВСТАВЬ СЮДА СВОЙ ТОКЕН ОТ BOTFATHER
-    TOKEN = "ТВОЙ_ТОКЕН_ЗДЕСЬ"
+    TOKEN = "9234885623:AAEU3ODaISC69FWT3szbdBXDxuLGNI-jkgl"
     
     app = Application.builder().token(TOKEN).build()
 
